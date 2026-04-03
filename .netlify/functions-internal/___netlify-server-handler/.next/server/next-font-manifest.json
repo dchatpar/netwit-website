@@ -1,0 +1,257 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/about/mission-values/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/about/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/about/team/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/blog/[slug]/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/blog/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/careers/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/case-studies/[slug]/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/case-studies/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/company-overview/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/compare/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/contact/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/events/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/faq/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/grants/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/how-it-works/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/ecommerce/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/education/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/financial-services/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/healthcare/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/hospitality/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/legal-immigration/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/logistics/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/professional-services/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/real-estate/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/industries/saas/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/partners/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/pricing/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/privacy-policy/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/quote/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/resources/ebooks/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/resources/infographics/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/resources/whitepapers/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/agentic-workflow-design/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/ai-infrastructure/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/ai-sales-development/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/conversational-ai/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/crm-automation/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/email-infrastructure/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/lead-generation/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/managed-ai-ops/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/marketing-automation/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/voice-ai/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/services/whatsapp-automation/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/terms/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/thank-you/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ],
+    "[project]/src/app/trust-center/page": [
+      "static/media/0c795a286deabae8-s.p.14tvuu96~wkr0.woff2",
+      "static/media/5c285b27cdda1fe8-s.p.0yo6-5yoeeudq.woff2",
+      "static/media/051742360c26797e-s.p.0f97p8c3305p~.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

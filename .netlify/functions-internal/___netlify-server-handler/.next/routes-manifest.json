@@ -1,0 +1,374 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/blog/[slug]",
+      "regex": "^/blog/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/blog/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/case-studies/[slug]",
+      "regex": "^/case\\-studies/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/case\\-studies/(?<nxtPslug>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/about/mission-values",
+      "regex": "^/about/mission\\-values(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about/mission\\-values(?:/)?$"
+    },
+    {
+      "page": "/about/team",
+      "regex": "^/about/team(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about/team(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/careers",
+      "regex": "^/careers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/careers(?:/)?$"
+    },
+    {
+      "page": "/case-studies",
+      "regex": "^/case\\-studies(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/case\\-studies(?:/)?$"
+    },
+    {
+      "page": "/company-overview",
+      "regex": "^/company\\-overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/company\\-overview(?:/)?$"
+    },
+    {
+      "page": "/compare",
+      "regex": "^/compare(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/compare(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/events",
+      "regex": "^/events(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/events(?:/)?$"
+    },
+    {
+      "page": "/faq",
+      "regex": "^/faq(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/faq(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/grants",
+      "regex": "^/grants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/grants(?:/)?$"
+    },
+    {
+      "page": "/how-it-works",
+      "regex": "^/how\\-it\\-works(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/how\\-it\\-works(?:/)?$"
+    },
+    {
+      "page": "/industries",
+      "regex": "^/industries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries(?:/)?$"
+    },
+    {
+      "page": "/industries/ecommerce",
+      "regex": "^/industries/ecommerce(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/ecommerce(?:/)?$"
+    },
+    {
+      "page": "/industries/education",
+      "regex": "^/industries/education(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/education(?:/)?$"
+    },
+    {
+      "page": "/industries/financial-services",
+      "regex": "^/industries/financial\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/financial\\-services(?:/)?$"
+    },
+    {
+      "page": "/industries/healthcare",
+      "regex": "^/industries/healthcare(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/healthcare(?:/)?$"
+    },
+    {
+      "page": "/industries/hospitality",
+      "regex": "^/industries/hospitality(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/hospitality(?:/)?$"
+    },
+    {
+      "page": "/industries/legal-immigration",
+      "regex": "^/industries/legal\\-immigration(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/legal\\-immigration(?:/)?$"
+    },
+    {
+      "page": "/industries/logistics",
+      "regex": "^/industries/logistics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/logistics(?:/)?$"
+    },
+    {
+      "page": "/industries/professional-services",
+      "regex": "^/industries/professional\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/professional\\-services(?:/)?$"
+    },
+    {
+      "page": "/industries/real-estate",
+      "regex": "^/industries/real\\-estate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/real\\-estate(?:/)?$"
+    },
+    {
+      "page": "/industries/saas",
+      "regex": "^/industries/saas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/industries/saas(?:/)?$"
+    },
+    {
+      "page": "/partners",
+      "regex": "^/partners(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners(?:/)?$"
+    },
+    {
+      "page": "/pricing",
+      "regex": "^/pricing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pricing(?:/)?$"
+    },
+    {
+      "page": "/privacy-policy",
+      "regex": "^/privacy\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/quote",
+      "regex": "^/quote(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/quote(?:/)?$"
+    },
+    {
+      "page": "/resources/ebooks",
+      "regex": "^/resources/ebooks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/resources/ebooks(?:/)?$"
+    },
+    {
+      "page": "/resources/infographics",
+      "regex": "^/resources/infographics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/resources/infographics(?:/)?$"
+    },
+    {
+      "page": "/resources/whitepapers",
+      "regex": "^/resources/whitepapers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/resources/whitepapers(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    },
+    {
+      "page": "/services/agentic-workflow-design",
+      "regex": "^/services/agentic\\-workflow\\-design(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/agentic\\-workflow\\-design(?:/)?$"
+    },
+    {
+      "page": "/services/ai-infrastructure",
+      "regex": "^/services/ai\\-infrastructure(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/ai\\-infrastructure(?:/)?$"
+    },
+    {
+      "page": "/services/ai-sales-development",
+      "regex": "^/services/ai\\-sales\\-development(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/ai\\-sales\\-development(?:/)?$"
+    },
+    {
+      "page": "/services/conversational-ai",
+      "regex": "^/services/conversational\\-ai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/conversational\\-ai(?:/)?$"
+    },
+    {
+      "page": "/services/crm-automation",
+      "regex": "^/services/crm\\-automation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/crm\\-automation(?:/)?$"
+    },
+    {
+      "page": "/services/email-infrastructure",
+      "regex": "^/services/email\\-infrastructure(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/email\\-infrastructure(?:/)?$"
+    },
+    {
+      "page": "/services/lead-generation",
+      "regex": "^/services/lead\\-generation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/lead\\-generation(?:/)?$"
+    },
+    {
+      "page": "/services/managed-ai-ops",
+      "regex": "^/services/managed\\-ai\\-ops(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/managed\\-ai\\-ops(?:/)?$"
+    },
+    {
+      "page": "/services/marketing-automation",
+      "regex": "^/services/marketing\\-automation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/marketing\\-automation(?:/)?$"
+    },
+    {
+      "page": "/services/voice-ai",
+      "regex": "^/services/voice\\-ai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/voice\\-ai(?:/)?$"
+    },
+    {
+      "page": "/services/whatsapp-automation",
+      "regex": "^/services/whatsapp\\-automation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services/whatsapp\\-automation(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    },
+    {
+      "page": "/terms",
+      "regex": "^/terms(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms(?:/)?$"
+    },
+    {
+      "page": "/thank-you",
+      "regex": "^/thank\\-you(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/thank\\-you(?:/)?$"
+    },
+    {
+      "page": "/trust-center",
+      "regex": "^/trust\\-center(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/trust\\-center(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
