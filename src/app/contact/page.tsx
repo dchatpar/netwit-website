@@ -213,9 +213,7 @@ export default function ContactPage() {
                   method="POST"
                 >
                   <input type="hidden" name="form-name" value="contact" />
-                      Don&apos;t fill this out: <input name="bot-field" onChange={handleInputChange} />
-                    </label>
-                  </p>
+
                     {/* Step 1: Basic Info */}
                     {currentStep === 1 && (
                       <div className="space-y-6">

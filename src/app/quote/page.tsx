@@ -205,9 +205,7 @@ export default function QuotePage() {
                   method="POST"
                 >
                   <input type="hidden" name="form-name" value="quote" />
-                      Don&apos;t fill this out: <input name="bot-field" />
-                    </label>
-                  </p>
+
                   {/* Step 1: Company Info */}
                   {currentStep === 1 && (
                     <div className="space-y-6">
