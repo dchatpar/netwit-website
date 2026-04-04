@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnimatedSection } from "@/components/animations/AnimatedSection";
@@ -6,6 +7,21 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "AI Automation for Your Industry | Real Estate, Healthcare, Legal & More",
+  description:
+    "Netwit serves 10+ industries with AI automation: Real Estate, Healthcare, Legal & Immigration, Financial Services, eCommerce, Logistics, Hospitality, Education, SaaS, and Professional Services.",
+  alternates: {
+    canonical: "https://netwit.ca/industries",
+  },
+  openGraph: {
+    title: "AI Automation for Your Industry | Netwit",
+    description:
+      "Industry-specific AI automation playbooks. We speak your language because we've solved your problems before.",
+    url: "https://netwit.ca/industries",
+  },
+};
 
 const industries = [
   {

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnimatedSection } from "@/components/animations/AnimatedSection";
@@ -18,6 +19,21 @@ import {
   ArrowRight,
   ArrowUpRight,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "AI Automation Services | Agentic Workflow, Sales & Marketing",
+  description:
+    "Explore Netwit's 8 AI automation domains: Agentic Workflow Design, AI Sales Development, Marketing Automation, Lead Generation, Conversational AI, CRM Automation, and more.",
+  alternates: {
+    canonical: "https://netwit.ca/services",
+  },
+  openGraph: {
+    title: "AI Automation Services | Netwit",
+    description:
+      "8 AI automation domains designed to run your business autonomously. From lead generation to customer service.",
+    url: "https://netwit.ca/services",
+  },
+};
 
 const services = [
   {

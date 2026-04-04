@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnimatedSection } from "@/components/animations/AnimatedSection";
@@ -6,6 +7,22 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Button } from "@/components/ui/Button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/Accordion";
 import { ArrowRight } from "lucide-react";
+import { FAQSchema } from "@/components/seo/FAQSchema";
+
+export const metadata: Metadata = {
+  title: "AI Automation FAQ | Common Questions About Agentic AI",
+  description:
+    "Answers to common questions about AI automation: What is agentic AI? How long does deployment take? What systems do you integrate with? Is my data secure? Learn more.",
+  alternates: {
+    canonical: "https://netwit.ca/faq",
+  },
+  openGraph: {
+    title: "AI Automation FAQ | Netwit",
+    description:
+      "Answers to common questions about AI automation, agentic systems, and Netwit's services.",
+    url: "https://netwit.ca/faq",
+  },
+};
 
 const faqs = [
   {
@@ -48,6 +65,7 @@ const faqs = [
 export default function FAQPage() {
   return (
     <>
+      <FAQSchema faqs={faqs} />
       <Navbar />
       <main className="pt-20">
         <section className="relative py-24 overflow-hidden">

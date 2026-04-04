@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnimatedSection } from "@/components/animations/AnimatedSection";
@@ -7,6 +8,21 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ArrowRight, Filter } from "lucide-react";
 import { caseStudies } from "@/lib/case-studies";
+
+export const metadata: Metadata = {
+  title: "AI Automation Case Studies | Real Results from Real Businesses",
+  description:
+    "See how leading businesses across Real Estate, Healthcare, Legal & Immigration, and more have achieved 340% lead increases, 91% no-show reductions, and 3× faster processing with Netwit's AI automation.",
+  alternates: {
+    canonical: "https://netwit.ca/case-studies",
+  },
+  openGraph: {
+    title: "AI Automation Case Studies | Netwit",
+    description:
+      "Real results from real businesses. See how Netwit's AI automation delivers measurable ROI.",
+    url: "https://netwit.ca/case-studies",
+  },
+};
 
 const industries = ["All", "Real Estate", "Healthcare", "Legal & Immigration", "Financial Services", "eCommerce", "Logistics"];
 

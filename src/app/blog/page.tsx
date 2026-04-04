@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnimatedSection } from "@/components/animations/AnimatedSection";
@@ -7,6 +8,21 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { ArrowRight, Clock, User } from "lucide-react";
 import { blogPosts } from "@/lib/blog-posts";
+
+export const metadata: Metadata = {
+  title: "AI Automation Blog | Insights on Agentic AI & Workflow Automation",
+  description:
+    "Expert insights on agentic AI, workflow automation, lead generation, multi-agent systems, and business transformation. Stay ahead with Netwit's AI automation blog.",
+  alternates: {
+    canonical: "https://netwit.ca/blog",
+  },
+  openGraph: {
+    title: "AI Automation Blog | Netwit",
+    description:
+      "Expert insights on agentic AI, workflow automation, and business transformation.",
+    url: "https://netwit.ca/blog",
+  },
+};
 
 const categories = [
   "All",

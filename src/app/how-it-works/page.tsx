@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Timeline } from "@/components/ui/Timeline";
@@ -8,6 +9,21 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/Accordion";
 import { ArrowRight, CheckCircle2, Calendar } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "How It Works | 5-Phase AI Automation Process",
+  description:
+    "Discover Netwit's proven 5-phase methodology: Discover & Audit, Architect, Build & Configure, Test & Validate, and Deploy & Manage. From kickoff to live agents in 4 weeks.",
+  alternates: {
+    canonical: "https://netwit.ca/how-it-works",
+  },
+  openGraph: {
+    title: "How It Works | Netwit AI Automation",
+    description:
+      "Our proven 5-phase methodology takes you from discovery to live AI agents in 4 weeks.",
+    url: "https://netwit.ca/how-it-works",
+  },
+};
 
 const phases = [
   {
