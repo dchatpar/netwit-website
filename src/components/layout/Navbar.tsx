@@ -31,9 +31,7 @@ import {
   BookOpen,
   Image,
   Coins,
-  BarChart3,
   TrendingUp,
-  Bot,
   Layers,
   Phone,
   Calendar,
@@ -299,7 +297,7 @@ function MobileDrawer({
               </Link>
               <button
                 onClick={onClose}
-                className="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center transition-colors"
+                className="w-11 h-11 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center transition-colors"
                 aria-label="Close menu"
               >
                 <X className="w-5 h-5 text-slate-600" />
@@ -619,7 +617,7 @@ export function Navbar() {
             {/* Mobile hamburger */}
             <button
               onClick={() => setIsMobileOpen(true)}
-              className="lg:hidden p-2 rounded-xl hover:bg-slate-100 transition-colors"
+              className="lg:hidden p-3 rounded-xl hover:bg-slate-100 transition-colors"
               aria-label="Open menu"
             >
               <Menu className="w-6 h-6 text-slate-700" />

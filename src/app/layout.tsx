@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Syne, DM_Sans, JetBrains_Mono } from "next/font/google";
+import { ChatWidget } from "@/components/ChatWidget";
+import { ChatLauncher } from "@/components/ChatLauncher";
+import { ExitIntentWrapper } from "@/components/ExitIntentWrapper";
 import "./globals.css";
 
 const syne = Syne({
@@ -64,14 +67,14 @@ export const metadata: Metadata = {
     title: "Netwit | Agentic AI Automation Company — Vancouver, Canada",
     description:
       "Netwit builds intelligent multi-agent automation systems that run your sales, marketing, and operations autonomously.",
-    images: [
+    images: process.env.NEXT_PUBLIC_SITE_URL ? [
       {
-        url: "/og-image.png",
+        url: `${process.env.NEXT_PUBLIC_SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
         alt: "Netwit - Agentic AI Automation",
       },
-    ],
+    ] : [],
   },
 };
 
@@ -101,22 +104,51 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        
+
         {/* Background orbs - subtle for light theme */}
         <div className="orb orb-1" aria-hidden="true" />
         <div className="orb orb-2" aria-hidden="true" />
         <div className="orb orb-3" aria-hidden="true" />
-        
+
         {/* Grid background */}
         <div className="grid-background fixed inset-0 pointer-events-none" aria-hidden="true" />
-        
+
         {/* Noise texture overlay */}
         <div className="noise-overlay" aria-hidden="true" />
-        
+
+        {/* Chat Widget */}
+        <ChatWidget />
+        <ChatLauncher />
+
+        {/* Exit Intent Popup (client-side, path-aware) */}
+        <ExitIntentWrapper />
+
         {/* Main content */}
         <main id="main-content" tabIndex={-1}>
           {children}
         </main>
+
+        {/* Google Analytics */}
+        {process.env.NEXT_PUBLIC_GA_ID && (
+          <>
+            <script
+              async
+              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
+            />
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `
+                  window.dataLayer = window.dataLayer || [];
+                  function gtag(){dataLayer.push(arguments);}
+                  gtag('js', new Date());
+                  gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
+                    page_path: window.location.pathname,
+                  });
+                `,
+              }}
+            />
+          </>
+        )}
       </body>
     </html>
   );

@@ -87,23 +87,23 @@ export function MagneticButton({
       {/* Glow effect on hover */}
       <div
         className={cn(
-          "absolute inset-0 rounded-inherit opacity-0 transition-opacity duration-300 pointer-events-none",
+          "absolute inset-0 rounded-full opacity-0 transition-opacity duration-300 pointer-events-none",
           isHovered && "opacity-100"
         )}
         style={{
           background: `radial-gradient(circle at 50% 50%, rgba(0, 87, 255, 0.15), transparent 70%)`,
         }}
       />
-      
+
       {/* Inner content */}
       <span className="relative z-10 flex items-center gap-2">
         {children}
       </span>
-      
+
       {/* Shine effect */}
       <div
         className={cn(
-          "absolute inset-0 rounded-inherit overflow-hidden pointer-events-none",
+          "absolute inset-0 rounded-full overflow-hidden pointer-events-none",
           "before:absolute before:top-0 before:-left-full before:w-full before:h-full",
           "before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent",
           "before:transform before:skew-x-[-20deg]",

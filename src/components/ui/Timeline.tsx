@@ -17,7 +17,7 @@ interface TimelineProps {
 
 export function Timeline({ steps, className }: TimelineProps) {
   return (
-    <div className={cn("relative", className)}>
+    <div className={cn("relative", className)} role="list">
       {/* Vertical line */}
       <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-blue-600 via-cyan-500 to-transparent hidden md:block" />
 
@@ -52,6 +52,7 @@ function TimelineItem({ step, index }: TimelineItemProps) {
   return (
     <div
       ref={ref}
+      role="listitem"
       className={cn(
         "relative md:grid md:grid-cols-2 md:gap-8",
         !isEven && "md:flex-row-reverse",

@@ -189,7 +189,7 @@ export function PremiumHome() {
           {/* Solid white overlay - no gradient */}
           <div className="absolute inset-0 bg-white" />
 
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-40 text-center">
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-40 text-center">
             {/* Badge */}
             <AnimatedSection delay={0}>
               <div className="mb-8">
@@ -299,7 +299,7 @@ export function PremiumHome() {
         </section>
 
         {/* Services Bento Grid */}
-        <section className="relative py-32 bg-white">
+        <section className="relative py-16 md:py-32 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <AnimatedSection>
               <div className="text-center mb-24">
@@ -591,7 +591,7 @@ export function PremiumHome() {
         </section>
 
         {/* CTA Section */}
-        <section className="relative py-32 overflow-hidden bg-white">
+        <section className="relative py-16 md:py-32 overflow-hidden bg-white">
           {/* Background effects */}
           <div className="absolute inset-0 gradient-mesh opacity-30" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-100 rounded-full blur-[150px] opacity-40" />

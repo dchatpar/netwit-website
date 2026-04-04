@@ -23,6 +23,7 @@ export function AgentNetworkCanvas() {
   const animationFrameRef = useRef<number | null>(null);
   const nodesRef = useRef<Node[]>([]);
   const edgesRef = useRef<Edge[]>([]);
+  const isVisibleRef = useRef(true);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -60,6 +61,12 @@ export function AgentNetworkCanvas() {
 
     // Animation loop
     const animate = (time: number) => {
+      // Check visibility at start of each frame
+      if (!isVisibleRef.current || document.visibilityState === "hidden") {
+        animationFrameRef.current = requestAnimationFrame(animate);
+        return;
+      }
+
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       // Update and draw nodes
@@ -143,8 +150,21 @@ export function AgentNetworkCanvas() {
 
     animationFrameRef.current = requestAnimationFrame(animate);
 
+    // Intersection observer to pause when out of view
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        isVisibleRef.current = entry.isIntersecting;
+      },
+      { threshold: 0.1 }
+    );
+
+    if (canvas) {
+      observer.observe(canvas);
+    }
+
     return () => {
       window.removeEventListener("resize", resizeCanvas);
+      observer.disconnect();
       if (animationFrameRef.current) {
         cancelAnimationFrame(animationFrameRef.current);
       }

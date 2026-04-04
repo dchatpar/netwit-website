@@ -77,14 +77,16 @@ interface AccordionItemProps {
 function AccordionItem({ value, children, className }: AccordionItemProps) {
   const { openItems } = useAccordionContext();
   const isOpen = openItems.has(value);
+  const contentId = `accordion-content-${value}`;
 
   return (
     <div className={cn(isOpen && "bg-blue-50/50 border-blue-200", "bg-white border border-slate-200 rounded-2xl px-6", className)}>
       {React.Children.map(children, (child) =>
         React.isValidElement(child)
-          ? React.cloneElement(child as React.ReactElement<{ isOpen: boolean; value: string }>, {
+          ? React.cloneElement(child as React.ReactElement<{ isOpen: boolean; value: string; id?: string }>, {
               isOpen,
               value,
+              id: contentId,
             })
           : child
       )}
@@ -101,11 +103,14 @@ interface AccordionTriggerProps {
 
 function AccordionTrigger({ children, className, isOpen, value }: AccordionTriggerProps) {
   const { toggleItem } = useAccordionContext();
+  const contentId = value ? `accordion-content-${value}` : undefined;
 
   return (
     <button
       type="button"
       onClick={() => value && toggleItem(value)}
+      aria-expanded={isOpen}
+      aria-controls={contentId}
       className={cn(
         "flex items-center justify-between w-full text-left font-medium transition-colors py-5 text-slate-900 hover:text-blue-600",
         className
@@ -131,9 +136,10 @@ interface AccordionContentProps {
   children: React.ReactNode;
   className?: string;
   isOpen?: boolean;
+  id?: string;
 }
 
-function AccordionContent({ children, className, isOpen }: AccordionContentProps) {
+function AccordionContent({ children, className, isOpen, id }: AccordionContentProps) {
   const contentRef = React.useRef<HTMLDivElement>(null);
   const [height, setHeight] = React.useState<number | undefined>(undefined);
 
@@ -145,11 +151,13 @@ function AccordionContent({ children, className, isOpen }: AccordionContentProps
 
   return (
     <div
+      id={id}
       className={cn(
         "overflow-hidden transition-all duration-300 ease-out",
         className
       )}
       style={{ height: isOpen ? height : 0 }}
+      role="region"
     >
       <div ref={contentRef} className="pb-5 text-slate-600">
         {children}

@@ -93,7 +93,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         
         {/* Shine effect for gradient button */}
         {variant === "gradient" && (
-          <span className="absolute inset-0 rounded-inherit overflow-hidden pointer-events-none">
+          <span className="absolute inset-0 rounded-full overflow-hidden pointer-events-none">
             <span className="absolute top-0 -left-full w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent transform skew-x-[-20deg] animate-[shine_2s_ease-in-out_infinite]" />
           </span>
         )}
