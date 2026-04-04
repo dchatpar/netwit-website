@@ -211,12 +211,8 @@ export default function ContactPage() {
                   onSubmit={handleSubmit}
                   name="contact"
                   method="POST"
-                  data-netlify="true"
-                  netlify-honeypot="bot-field"
                 >
                   <input type="hidden" name="form-name" value="contact" />
-                  <p hidden>
-                    <label>
                       Don&apos;t fill this out: <input name="bot-field" onChange={handleInputChange} />
                     </label>
                   </p>

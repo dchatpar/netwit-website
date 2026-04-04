@@ -203,12 +203,8 @@ export default function QuotePage() {
                   onSubmit={handleSubmit}
                   name="quote"
                   method="POST"
-                  data-netlify="true"
-                  netlify-honeypot="bot-field"
                 >
                   <input type="hidden" name="form-name" value="quote" />
-                  <p hidden>
-                    <label>
                       Don&apos;t fill this out: <input name="bot-field" />
                     </label>
                   </p>
