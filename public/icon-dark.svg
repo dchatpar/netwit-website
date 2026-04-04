@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="netwitGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E0F7FF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <filter id="glowLight" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="nodeGlowLight" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle for dark mode -->
+  <circle cx="32" cy="32" r="30" fill="#0F172A"/>
+
+  <!-- Main N shape formed by connected nodes -->
+  <g filter="url(#glowLight)">
+    <!-- Left vertical stroke -->
+    <circle cx="16" cy="14" r="5" fill="url(#netwitGradLight)"/>
+    <circle cx="16" cy="32" r="3.5" fill="url(#netwitGradLight)" opacity="0.85"/>
+    <circle cx="16" cy="50" r="5" fill="url(#netwitGradLight)"/>
+
+    <!-- Right vertical stroke -->
+    <circle cx="48" cy="14" r="5" fill="url(#netwitGradLight)"/>
+    <circle cx="48" cy="32" r="3.5" fill="url(#netwitGradLight)" opacity="0.85"/>
+    <circle cx="48" cy="50" r="5" fill="url(#netwitGradLight)"/>
+
+    <!-- Center diagonal node - glowing -->
+    <circle cx="32" cy="23" r="5" fill="#00E5FF" filter="url(#nodeGlowLight)"/>
+  </g>
+
+  <!-- Connection lines forming the N -->
+  <g stroke="url(#netwitGradLight)" stroke-width="2.5" stroke-linecap="round" opacity="0.95">
+    <!-- Verticals -->
+    <line x1="16" y1="19" x2="16" y2="28"/>
+    <line x1="48" y1="19" x2="48" y2="28"/>
+    <!-- Diagonals -->
+    <line x1="16" y1="14" x2="32" y2="23"/>
+    <line x1="32" y1="23" x2="48" y2="32"/>
+    <line x1="48" y1="32" x2="48" y2="45"/>
+    <!-- Lower connection -->
+    <line x1="16" y1="32" x2="32" y2="41" opacity="0.6"/>
+  </g>
+
+  <!-- Accent nodes - glowing cyan -->
+  <g filter="url(#nodeGlowLight)">
+    <circle cx="24" cy="18" r="2.5" fill="#00E5FF" opacity="0.9"/>
+    <circle cx="40" cy="28" r="2.5" fill="#00E5FF" opacity="0.9"/>
+    <circle cx="24" cy="42" r="2" fill="#00D4AA" opacity="0.8"/>
+    <circle cx="40" cy="48" r="2" fill="#00D4AA" opacity="0.8"/>
+  </g>
+
+  <!-- Subtle connection lines -->
+  <g stroke="#00E5FF" stroke-width="1" stroke-linecap="round" opacity="0.5">
+    <line x1="16" y1="14" x2="24" y2="18"/>
+    <line x1="32" y1="23" x2="40" y2="28"/>
+    <line x1="16" y1="32" x2="24" y2="42"/>
+    <line x1="48" y1="32" x2="40" y2="28"/>
+    <line x1="40" y1="28" x2="40" y2="48"/>
+    <line x1="48" y1="50" x2="40" y2="48"/>
+  </g>
+</svg>
