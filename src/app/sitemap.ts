@@ -39,7 +39,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog",
     "/contact",
     "/grants",
-    "/pricing",
     "/trust-center",
     "/compare",
     "/resources",

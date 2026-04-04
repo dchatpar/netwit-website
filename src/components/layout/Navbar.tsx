@@ -72,7 +72,6 @@ const resources = [
 const quickLinks = [
   { href: "/case-studies", label: "Case Studies" },
   { href: "/how-it-works", label: "How It Works" },
-  { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact" },
 ];
@@ -83,7 +82,7 @@ function MegaMenu({
   active,
   onClose,
 }: {
-  active: "services" | "industries" | null;
+  active: "services" | "industries" | "resources" | null;
   onClose: () => void;
 }) {
   return (
@@ -108,35 +107,35 @@ function MegaMenu({
             className="absolute top-full left-0 right-0 z-50"
           >
             <div className="bg-white border-b border-slate-200 shadow-2xl">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
                 {active === "services" && (
-                  <div className="grid lg:grid-cols-[1fr_320px] gap-8">
+                  <div className="grid lg:grid-cols-[1fr_280px] gap-6 lg:gap-8">
                     {/* Services grid */}
                     <div>
                       <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
                         Services
                       </p>
-                      <div className="grid grid-cols-2 gap-3">
+                      <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-2 gap-2 md:gap-3">
                         {services.map((s, i) => (
                           <motion.div
                             key={s.href}
                             initial={{ opacity: 0, y: 8 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ delay: i * 0.04, duration: 0.2 }}
+                            transition={{ delay: i * 0.03, duration: 0.2 }}
                           >
                             <Link
                               href={s.href}
                               onClick={onClose}
-                              className="group flex items-start gap-3 p-4 rounded-2xl hover:bg-blue-50/60 transition-colors"
+                              className="group flex items-start gap-2 md:gap-3 p-3 md:p-4 rounded-xl hover:bg-blue-50/60 transition-colors"
                             >
-                              <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-200 transition-colors">
-                                <s.icon className="w-5 h-5 text-blue-600" />
+                              <div className="w-9 h-9 md:w-10 md:h-10 rounded-lg md:rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-200 transition-colors">
+                                <s.icon className="w-4 h-4 md:w-5 md:h-5 text-blue-600" />
                               </div>
                               <div>
-                                <p className="font-medium text-slate-900 text-sm group-hover:text-blue-600 transition-colors">
+                                <p className="font-medium text-slate-900 text-xs md:text-sm group-hover:text-blue-600 transition-colors">
                                   {s.label}
                                 </p>
-                                <p className="text-xs text-slate-500 mt-0.5">{s.desc}</p>
+                                <p className="hidden md:block text-xs text-slate-500 mt-0.5">{s.desc}</p>
                               </div>
                             </Link>
                           </motion.div>
@@ -144,36 +143,36 @@ function MegaMenu({
                       </div>
                     </div>
                     {/* Featured card */}
-                    <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 p-6 flex flex-col justify-between">
+                    <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 p-4 md:p-6 flex flex-col justify-between">
                       <div>
-                        <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center mb-4">
-                          <TrendingUp className="w-5 h-5 text-white" />
+                        <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/20 flex items-center justify-center mb-3 md:mb-4">
+                          <TrendingUp className="w-4 h-4 md:w-5 md:h-5 text-white" />
                         </div>
-                        <h3 className="font-bold text-white text-lg font-[family-name:var(--font-syne)] mb-2">
+                        <h3 className="font-bold text-white text-base md:text-lg font-[family-name:var(--font-syne)] mb-2">
                           Ready to Automate?
                         </h3>
-                        <p className="text-blue-100 text-sm">
-                          Book a free 60-minute AI audit and discover your automation opportunities.
+                        <p className="text-blue-100 text-xs md:text-sm">
+                          Book a free 60-minute AI audit.
                         </p>
                       </div>
-                      <div className="mt-6">
-                        <div className="grid grid-cols-2 gap-3 mb-5">
-                          <div className="bg-white/15 rounded-xl p-3 text-center">
-                            <p className="text-2xl font-bold text-white">340%</p>
-                            <p className="text-xs text-blue-100">Avg Lead Increase</p>
+                      <div className="mt-4 md:mt-6">
+                        <div className="grid grid-cols-2 gap-2 md:gap-3 mb-3 md:mb-5">
+                          <div className="bg-white/15 rounded-lg md:rounded-xl p-2 md:p-3 text-center">
+                            <p className="text-xl md:text-2xl font-bold text-white">340%</p>
+                            <p className="text-[10px] md:text-xs text-blue-100">Lead Increase</p>
                           </div>
-                          <div className="bg-white/15 rounded-xl p-3 text-center">
-                            <p className="text-2xl font-bold text-white">91%</p>
-                            <p className="text-xs text-blue-100">No-Show Reduction</p>
+                          <div className="bg-white/15 rounded-lg md:rounded-xl p-2 md:p-3 text-center">
+                            <p className="text-xl md:text-2xl font-bold text-white">91%</p>
+                            <p className="text-[10px] md:text-xs text-blue-100">No-Show Reduction</p>
                           </div>
                         </div>
                         <Link href="/contact" onClick={onClose}>
                           <Button
                             size="sm"
-                            className="w-full bg-white text-blue-600 hover:bg-blue-50 shadow-lg"
+                            className="w-full bg-white text-blue-600 hover:bg-blue-50 shadow-lg text-xs md:text-sm"
                           >
                             Book Free Audit
-                            <ArrowRight className="ml-2 w-4 h-4" />
+                            <ArrowRight className="ml-1 md:ml-2 w-3 h-3 md:w-4 md:h-4" />
                           </Button>
                         </Link>
                       </div>
@@ -186,37 +185,71 @@ function MegaMenu({
                     <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
                       Industries
                     </p>
-                    <div className="grid grid-cols-4 gap-3">
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3">
                       {industries.map((ind, i) => (
                         <motion.div
                           key={ind.href}
                           initial={{ opacity: 0, y: 8 }}
                           animate={{ opacity: 1, y: 0 }}
-                          transition={{ delay: i * 0.04, duration: 0.2 }}
+                          transition={{ delay: i * 0.03, duration: 0.2 }}
                         >
                           <Link
                             href={ind.href}
                             onClick={onClose}
-                            className="group flex flex-col items-center gap-3 p-5 rounded-2xl hover:bg-slate-50 transition-colors text-center"
+                            className="group flex flex-col items-center gap-2 md:gap-3 p-3 md:p-4 rounded-xl hover:bg-slate-50 transition-colors text-center"
                           >
-                            <div className="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center group-hover:bg-blue-100 transition-colors">
-                              <ind.icon className="w-6 h-6 text-slate-600 group-hover:text-blue-600 transition-colors" />
+                            <div className="w-10 h-10 md:w-12 md:h-12 rounded-xl bg-slate-100 flex items-center justify-center group-hover:bg-blue-100 transition-colors">
+                              <ind.icon className="w-5 h-5 md:w-6 md:h-6 text-slate-600 group-hover:text-blue-600 transition-colors" />
                             </div>
-                            <p className="text-sm font-medium text-slate-900 group-hover:text-blue-600 transition-colors">
+                            <p className="text-xs md:text-sm font-medium text-slate-900 group-hover:text-blue-600 transition-colors">
                               {ind.label}
                             </p>
                           </Link>
                         </motion.div>
                       ))}
                     </div>
-                    <div className="mt-6 pt-6 border-t border-slate-100 flex justify-center">
+                    <div className="mt-4 md:mt-6 pt-4 md:pt-6 border-t border-slate-100 flex justify-center">
                       <Link
                         href="/industries"
                         onClick={onClose}
-                        className="flex items-center gap-2 text-sm font-medium text-blue-600 hover:text-blue-700 transition-colors"
+                        className="flex items-center gap-2 text-xs md:text-sm font-medium text-blue-600 hover:text-blue-700 transition-colors"
                       >
-                        View all industries <ArrowRight className="w-4 h-4" />
+                        View all industries <ArrowRight className="w-3 h-3 md:w-4 md:h-4" />
                       </Link>
+                    </div>
+                  </div>
+                )}
+
+                {active === "resources" && (
+                  <div className="max-w-md">
+                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
+                      Resources
+                    </p>
+                    <div className="grid grid-cols-1 gap-2">
+                      {resources.map((r, i) => (
+                        <motion.div
+                          key={r.href}
+                          initial={{ opacity: 0, y: 8 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: i * 0.05, duration: 0.2 }}
+                        >
+                          <Link
+                            href={r.href}
+                            onClick={onClose}
+                            className="group flex items-center gap-3 p-4 rounded-xl hover:bg-blue-50/60 transition-colors"
+                          >
+                            <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-200 transition-colors">
+                              <r.icon className="w-5 h-5 text-blue-600" />
+                            </div>
+                            <div>
+                              <p className="font-medium text-slate-900 text-sm group-hover:text-blue-600 transition-colors">
+                                {r.label}
+                              </p>
+                              <p className="text-xs text-slate-500 mt-0.5">{r.desc}</p>
+                            </div>
+                          </Link>
+                        </motion.div>
+                      ))}
                     </div>
                   </div>
                 )}
